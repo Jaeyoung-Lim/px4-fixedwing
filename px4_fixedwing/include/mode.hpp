@@ -39,11 +39,11 @@ public:
     // setpoint_s.withAirspeedDirection(0.F);
     // setpoint_s.withLateralAcceleration(2.F); // feedforward
     // setpoint_s.withAltitude(500.F);
-    setpoint_s.withEquivalentAirspeed(9.F);
+    setpoint_s.withEquivalentAirspeed(12.F);
     
     px4_ros2::FwControlConfiguration config_s;
-    /// TODO: Invalid flag
-    // config_s.speed_weight = 2;
+
+    config_s.withSpeedWeight(2.0);
     config_s.withThrottleLimits(0.0, 0.0);
 
 
